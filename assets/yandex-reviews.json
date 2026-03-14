@@ -1,0 +1,2121 @@
+{
+    "data": {
+        "reviews": [
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отклик",
+                    "updatedTime": "2025-10-07T11:42:42.432Z"
+                },
+                "reviewId": "nv1-YT4z6VpMwIGWorHBTjWpyW9RML",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Алибек Шарифжонов",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Хожу сюда не первый раз и всегда доволен! Атмосфера классная, персонал дружелюбный, чувствуешь себя как среди друзей. Пока ждёшь - можно поиграть в PS5 или выпить чай/кофе.\n\nМастер Бахром ака 🔥 - стрижёт так, как нужно, даже если сам толком не знаешь, что хочешь. Всё аккуратно и стильно.\n\nБыл с моими братишками-двойняшками - им тоже очень понравилось! Теперь только туда и просятся 😅✂️",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's not the first time I've been here and I'm always happy! The atmosphere is great, the staff is friendly, and you feel like you're among friends. While you're waiting, you can play PS5 or drink tea/coffee.\n\nMaster Fringe aka 🔥 - cuts the right way, even if you don't really know what you want. Everything is neat and stylish.\n\nI was with my twin brothers - they really liked it too! That 's all they 're asking for now 😅✂️",
+                    "tr": "Buraya ilk defa gelmiyorum ve her zaman memnunum! Atmosfer harika, personel cana yakın, arkadaşlar arasındaymış gibi hissediyorsun. Beklerken PS5 oynayabilir veya çay / kahve içebilirsiniz.\n\nUsta saçaklarla aka - ne istediğini gerçekten bilmesen bile gerektiği gibi kesiyor. Her şey temiz ve şık.\n\nİkiz kardeşlerimle birlikteydim - onlar da çok beğendiler! Şimdi sadece oraya soruyorlar 😅✂️"
+                },
+                "rating": 5,
+                "updatedTime": "2025-08-28T04:28:32.117Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "14774583_2a00000198eeef4fe97c8606b99a803ff976",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14774583/2a00000198eeef4fe97c8606b99a803ff976/{size}",
+                        "createdTime": 1756355319333,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355319333,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "14823903_2a00000198eeef8361f570935e3f4cb968b9",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14823903/2a00000198eeef8361f570935e3f4cb968b9/{size}",
+                        "createdTime": 1756355332416,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355332416,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "15043309_2a00000198eeeff65437d3665a5653a8dbc3",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15043309/2a00000198eeeff65437d3665a5653a8dbc3/{size}",
+                        "createdTime": 1756355362002,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355362002,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16055577_2a00000198eef00fc78ea30a9683507d0baf",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16055577/2a00000198eef00fc78ea30a9683507d0baf/{size}",
+                        "createdTime": 1756355368529,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355368529,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16113897_2a00000198eeef6e95218cd83bc70f50b1de",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16113897/2a00000198eeef6e95218cd83bc70f50b1de/{size}",
+                        "createdTime": 1756355327043,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355327043,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16390227_2a00000198eeefde4a17d855707df08c7c03",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16390227/2a00000198eeefde4a17d855707df08c7c03/{size}",
+                        "createdTime": 1756355355933,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355355933,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16609617_2a00000198eeefc0dafcbce8377191407bc9",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16609617/2a00000198eeefc0dafcbce8377191407bc9/{size}",
+                        "createdTime": 1756355348149,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355348149,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16823151_2a00000198eeef5d9d88f39222be83044fbf",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16823151/2a00000198eeef5d9d88f39222be83044fbf/{size}",
+                        "createdTime": 1756355322869,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355322869,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "16965486_2a00000198eeef97b5b36187af56b2befb18",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16965486/2a00000198eeef97b5b36187af56b2befb18/{size}",
+                        "createdTime": 1756355337803,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Алибек Шарифжонов",
+                            "publicId": "5pmdzvtygqtnjw8wt2k0jk3y0c",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0f-7/{size}",
+                            "updateTime": 1756355337803,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отклик",
+                    "updatedTime": "2025-10-07T11:43:12.523Z"
+                },
+                "reviewId": "f6fQimLrEoFRByVBowp5T1_mlaBt9g8Dr",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Абдулла Абибулов",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "9q4z5y9ce5u1upnvrtww3tnrqc",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Посетил барбершоп — и это точно лучшее решение за последнее время! Атмосфера на высшем уровне: уютно, стильно и по-настоящему по-мужски. Но главное — мастерство Тимура. Это не просто барбер, это волшебник с ножницами! Он сразу понял, что я хочу, посоветовал по форме, дал рекомендации по уходу — и в итоге я вышел с идеальной стрижкой и отличным настроением.\n\nОбслуживание, подход и качество — 100 из 10! Теперь только к Тимуру. Спасибо за профессионализм и душевность!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I visited a barbershop — and this is definitely the best decision in recent times! The atmosphere is at the highest level: cozy, stylish and truly masculine. But the main thing is Timur's skill. It's not just a barber, it's a wizard with scissors! He immediately understood what I wanted, advised me on the form, gave recommendations on care — and in the end I came out with a perfect haircut and a great mood.\n\nService, approach and quality — 100 out of 10! Now only to Timur. Thank you for your professionalism and sincerity!",
+                    "tr": "Berber dükkanı ziyaret etti — ve bu kesinlikle son hafızanın en iyi kararı! Atmosfer birinci sınıf: rahat, şık ve gerçekten erkeksi. Ama asıl mesele Timur'un becerisidir. Bu sadece bir berber değil, bu makaslı bir sihirbaz! Ne istediğimi hemen anladı, formda tavsiye etti, bakım önerileri verdi - ve sonunda mükemmel bir saç kesimi ve harika bir ruh hali ile dışarı çıktım.\n\nHizmet, yaklaşım ve kalite - 10 üzerinden 100! Şimdi sadece Timur'a. Profesyonellik ve samimiyetiniz için teşekkür ederiz!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-07-06T14:05:13.027Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо огромное за такой подробный и восторженный отзыв! 💖 Мы в Cult Barbershop искренне рады, что вы оценили нашу атмосферу, сервис и, конечно, работу наших барберов. Для нас важно, чтобы каждый клиент чувствовал себя особенным и получал не просто стрижку или уход, а настоящий опыт, который запомнится надолго. 😊\n\nМы гордимся тем, что создали место, где каждая деталь продумана до мелочей: от комфортных массажных кресел и вкусного кофе до PlayStation для вашего удовольствия. А наши барберы – это действительно наша гордость! Они не просто профессионалы, а настоящие мастера своего дела, которые вкладывают душу в каждую стрижку. 💈✨\n\nОсобенно приятно, что вы отметили участие нашего СЕО – это действительно показатель того, как мы ценим каждого клиента и стремимся к идеальному сервису.\n\nСпасибо, что выбрали Cult Barbershop! Мы будем рады видеть вас снова и снова, чтобы снова подарить вам незабываемые эмоции и безупречный стиль. 💖 До встречи! 😊",
+                    "updatedTime": "2025-03-04T19:22:51.267Z"
+                },
+                "reviewId": "3ZKKWhBBaHFOLWkQe8pzlATGrAIzreC",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Tohir Sultanov",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/45566/niQZTL8lXMBXEmmXgrL3hQWOFY-1574964310/{size}",
+                    "professionLevel": "Знаток города 14 уровня",
+                    "publicId": "n6vrg0atdt1puxyghpx5gxvmgm",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "\nБарбершоп Cult – это не просто место, где тебе подровняют бороду и сделают стильную стрижку, а настоящий мужской храм ухода и комфорта!\n\nС самого входа ты понимаешь, что попал в культовый (не просто так же название!) барбершоп, где внимание к деталям возведено в абсолют. Сервис – высший пилотаж, начиная от приветствия администраторов, которые реально заботятся о клиентах, и заканчивая атмосферой, которая напоминает элитный клуб, куда впускают только по особым привилегиям.\n\nЧто цепляет с первых минут?\n\n✅ Массажные кресла – не просто удобные, а прямо Топ из Топов! Пока ждёшь свою очередь или отдыхаешь после стрижки – полный релакс.\n✅ Кофе уровня лучших кофеен – ароматный, свежий, подают с улыбкой, и это не просто формальность. Тут реально уважают клиентов!\n✅ PlayStation – для тех, кто не хочет залипать в телефон. Можно скатать пару каток в FIFA или Mortal Kombat, пока ждёшь свою очередь.\n✅ Стерильность и порядок – всё на высшем уровне. Инструменты чистейшие, кресла ухоженные, атмосфера – максимально премиальная.\n\nНо главное сокровище – это барберы. Здесь стригут не просто мастера, а настоящие художники! Видно, что у них не просто руки растут из правильного места, а что они кайфуют от своей работы и делают её с душой. Каждая деталь прорабатывается, советуют, подсказывают, объясняют, как ухаживать за волосами после.\n\nИ самый сок? Когда за дело берётся сам СЕО! Это уже уровень “вау, серьезно?!” Когда владелец сам встаёт за кресло, это о многом говорит. Подход, уровень, стиль – всё на бесконечно крутом уровне!\n\nВывод: если ты хочешь не просто подстричься, а получить опыт, который запомнится, Cult – это однозначно то место, куда стоит идти. 5/5, и я ещё вернусь!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "\nBarbershop Cult is not just a place where your beard will be trimmed and a stylish haircut will be done, but a real men's temple of care and comfort!\n\nFrom the very entrance, you realize that you have entered a cult (not just the same name!) A barbershop where attention to detail is absolute. The service is aerobatic, starting from greeting administrators who really care about customers, and ending with an atmosphere that resembles an elite club, where they are allowed only by special privileges.\n\nWhat catches on from the first minutes?\n\n Massage chairs are not just comfortable, but right Top of the Tops! While waiting for your turn or relaxing after a haircut, complete relaxation.\n The coffee of the best coffee shops is fragrant, fresh, served with a smile, and it's not just a formality. Customers are really respected here!\n PlayStation is for those who don't want to stick to their phone. You can roll a couple of ice rinks in FIFA or Mortal Kombat while waiting for your turn.\n✅ Sterility and order – everything is at the highest level. The instruments are clean, the chairs are well maintained, and the atmosphere is as premium as possible.\n\nBut the main treasure is the barbershops. It's not just craftsmen who cut hair here, but real artists! It is clear that their hands are not just growing out of the right place, but that they enjoy their work and do it with their hearts. Every detail is worked out, advised, prompted, explained how to take care of your hair after.\n\nAnd the juice itself? When the CEO himself gets down to business! This is already the level of “wow, seriously?!”When the owner gets behind the chair himself, it says a lot. Approach, level, style – everything is on an infinitely cool level!\n\nConclusion: if you don't just want to get a haircut, but get an experience that will be remembered, Cult is definitely the place to go. 5/5, and I'll be back!",
+                    "tr": "\nBerber Kültü sadece sakalınızı kesip şık bir saç kesimi yapacağınız bir yer değil, gerçek bir erkek bakım ve rahatlık tapınağıdır!\n\nGirişten itibaren, kült olana girdiğinizi anlıyorsunuz (sadece isim değil!) ayrıntılara gösterilen ilginin mutlak hale getirildiği berber dükkanı. Hizmet, müşterileri gerçekten önemseyen yöneticileri karşılamaktan, yalnızca özel ayrıcalıklarla kabul edildikleri seçkin bir kulübü andıran bir atmosfere kadar akrobasidir.\n\nİlk dakikalardan itibaren akılda kalıcı olan nedir?\n\n✅ Masaj koltukları sadece rahat değil, aynı zamanda Üstlerin üst kısmıdır! Sıranızı beklerken veya saç kesiminden sonra dinlenirken - tamamen rahatlayın.\n✅ En iyi kahve dükkanları düzeyinde kahve - kokulu, taze, gülümsemeyle servis ediliyor ve bu sadece bir formalite değil. Burada müşterilere gerçekten saygı duyuyorlar!\n✅ PlayStation – Telefona yapışmak istemeyenler içindir. Sıranızı beklerken FIFA veya Mortal Kombat'ta birkaç buz pateni pisti yuvarlayabilirsiniz.\n✅ Kısırlık ve düzen en üst düzeydedir. Aletler en temiz, koltuklar bakımlı, atmosfer en üstündür.\n\nAma asıl hazine berberlerdir. Burada sadece ustalar kesilmiyor, aynı zamanda gerçek sanatçılar da kesiliyor! Sadece elleri doğru yerden büyümekle kalmadıkları, işlerinden heyecanlandıkları ve bunu ruhlarıyla yaptıkları açıktır. Her detay çalışılır, tavsiye edilir, tavsiye edilir, sonrasında saça nasıl bakılacağını açıklar.\n\nVe en çok meyve suyu mu? Seo'nun kendisi işe girdiğinde! Bu zaten “vay canına, cidden mi?!” Sahibi sandalyenin arkasında durduğunda, bu çok şey söylüyor. Yaklaşım, seviye, stil - her şey sonsuz derecede havalı bir seviyede!\n\nSonuç: Sadece saçını kesmekle kalmayıp, hatırlanacak bir deneyim yaşamak istiyorsan, Cult kesinlikle gitmeye değer bir yer. 5/5, ben de geri döneceğim!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-27T20:19:18.696Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "13916077_2a00000195491058c375811160d006389d5b",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13916077/2a00000195491058c375811160d006389d5b/{size}",
+                        "createdTime": 1740687566826,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Tohir Sultanov",
+                            "publicId": "n6vrg0atdt1puxyghpx5gxvmgm",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/45566/niQZTL8lXMBXEmmXgrL3hQWOFY-1574964310/{size}",
+                            "updateTime": 1740687566826,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "14377326_2a00000195491074c7e726f656c948081e2a",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14377326/2a00000195491074c7e726f656c948081e2a/{size}",
+                        "createdTime": 1740687573261,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Tohir Sultanov",
+                            "publicId": "n6vrg0atdt1puxyghpx5gxvmgm",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/45566/niQZTL8lXMBXEmmXgrL3hQWOFY-1574964310/{size}",
+                            "updateTime": 1740687573261,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": [
+                    {
+                        "type": "video",
+                        "id": "22046692130945807",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-vh/5217116/2a000001954d15093fcf44b006a51c472a2c/orig",
+                        "videoUrl": "https://frontend.vh.yandex.ru/player/vD_vvhFlTTgA",
+                        "size": {
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        "createdTime": 1740687558913,
+                        "status": "ACCEPTED"
+                    }
+                ]
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв",
+                    "updatedTime": "2025-11-13T09:47:57.570Z"
+                },
+                "reviewId": "aMmZRG5VpI0MwzxhX0pv5HrHJOZGy2",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "одилбек азларов",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "7kyjx1n09phrn44frc49f4cg08",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Посетил барбершоп Cult и остался очень доволен. Атмосфера уютная, ребята дружелюбные и внимательно относятся к каждому клиенту. Мастер сразу понял, какой образ я хочу, и сделал всё идеально. Чувствуется профессионализм и опыт. Обязательно вернусь снова! Рекомендую всем, кто ценит качество и стиль.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I visited barbershop Cult and was very satisfied. The atmosphere is cozy, the guys are friendly and attentive to each client. The master immediately understood what kind of image I wanted and did everything perfectly. There is a sense of professionalism and experience. I will definitely come back again! I recommend it to anyone who appreciates quality and style.",
+                    "tr": "Cult Barbershop'u ziyaret etti ve çok memnun kaldı. Atmosfer rahat, çocuklar arkadaş canlısı ve her müşteriye özen gösteriyor. Usta hangi görüntüyü istediğimi hemen anladı ve her şeyi mükemmel bir şekilde yaptı. Profesyonellik ve deneyim hissedilir. Kesinlikle tekrar döneceğim! Kaliteye ve stile değer veren herkese tavsiye ederim."
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:29:00.273Z",
+                "reactions": {
+                    "likes": 2,
+                    "dislikes": 0,
+                    "userReaction": "LIKE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв",
+                    "updatedTime": "2025-11-13T09:48:00.033Z"
+                },
+                "reviewId": "-O-EpWMbKJDW2W-68vPu3ou-VlL1DHZ",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Samandarkhon Odilkhonov",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "03e1bvqy60c09eubtz9xk1vg9w",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень классное место — уютно, комфортно, атмосфера на высшем уровне! Стригся у барбера Абдухамида — настоящий профессионал своего дела. Сделал причёску просто идеально, учёл все пожелания. Всем советую заглянуть, не пожалеете! ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's a very cool place — cozy, comfortable, and the atmosphere is top notch! I got my hair cut by barber Abdukhamid, a true professional in his field. I did my hair just perfectly, took into account all the wishes. I advise everyone to take a look, you won't regret it! ",
+                    "tr": "Çok havalı bir yer - rahat, konforlu, atmosfer birinci sınıf! Barber Abduhamid'in saçını kestim - işinde gerçek bir profesyonel. Saçını mükemmel bir şekilde yaptım, tüm dileklerimi dikkate aldım. Herkese bir göz atmanızı tavsiye ederim, pişman olmayacaksınız! "
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:13:55.025Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв",
+                    "updatedTime": "2025-10-07T11:42:56.547Z"
+                },
+                "reviewId": "1ldNvC7tDAcVTFJNnxGGBnFPIuSA6ho",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Robert",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "4p0ugp0f65t0hqb16vvedv6eb8",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Стригся у Джурабека в Cult - крутой барбер. В профессии разбирается отлично: я показал фото, и он с первого раза понял, что хочу. У меня нестандартная стрижка, раньше стригся и в Турции, и в Таджикистане — всегда что-то не то. А тут впервые всё сделано именно так, как надо, без лишних слов и переделок. Плюс сам сервис приятно удивил — массаж головы, масла, удобное кресло. Очень доволен.\n\n",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I got my hair cut at Jurabek's Cult - cool barber. He knows his profession perfectly well: I showed him the photo, and the first time he understood what I wanted. I have a non—standard haircut, I've had it cut before in both Turkey and Tajikistan - there's always something wrong. And here, for the first time, everything is done exactly as it should be, without unnecessary words and alterations. Plus, the service itself was pleasantly surprised — head massage, oil, comfortable armchair. I am very pleased.\n\n",
+                    "tr": "Cult'ta Jurabek'in saçını kestim - havalı berber. Mesleği mükemmel bir şekilde anlıyor: Fotoğrafı gösterdim ve ilk seferinde istediğimi anladı. Standart olmayan bir saç kesimim var, daha önce hem Türkiye'de hem de Tacikistan'da saçımı kestim — her zaman bir şeyler ters gidiyor. Ve burada ilk kez, daha fazla uzatmadan ve değişiklik yapmadan her şey tam olarak olması gerektiği gibi yapılır. Ayrıca, hizmetin kendisi hoş bir şekilde şaşırttı - baş masajı, yağlar, rahat bir sandalye. Çok memnunum.\n\n"
+                },
+                "rating": 5,
+                "updatedTime": "2025-08-16T09:25:30.692Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Мы счастливы, что ваш визит в наш барбершоп всей семьей прошел так замечательно! 🤩 Здорово, что даже самые маленькие наши клиенты чувствуют себя спокойно и комфортно, а старший сын в восторге от стрижки. 💈 Мы рады, что вы смогли совместить стрижку сыновей с массажем, насладившись сервисом на высшем уровне – ведь в нашем барбершопе мы заботимся о каждом госте, предлагая воду, кофе, чай и отличную атмосферу! ☕",
+                    "updatedTime": "2025-02-10T12:37:03.507Z"
+                },
+                "reviewId": "SPj08jDaODxNQRNEi1XQFaHM-wBOwhqMn",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Зебо Т.",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 5 уровня",
+                    "publicId": "4hcy7v2ay3bp82fbkc1twda59c",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Была сегодня второй раз,первый раз сына привела сыну 1,5. Года отлично спокойно сидел,второму сыну 4 года ,ему очень очень понравилось сказал теперь сюда его всегда привозить,сервиз отличный,пока сыну стригли я получала массаж,все супер на высшем уровне ,мастера тоже все приветливые,девушка на ресепшене очень приятная,предложила воду,кофе,чай ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I was here today for the second time, I brought my son for the first time. My son was 1.5 years old. He sat quietly for a great year, my second son was 4 years old, he really liked it, he said now they always bring him here, the service is great, while my son was getting a haircut, I got a massage,everything is super at the highest level,the masters are also all friendly, the girl at the reception is very pleasant,offered water, coffee, tea ",
+                    "tr": "Bugün ikinci kez, oğlumu oğluma ilk kez 1,5 getirdim. Bir yıl boyunca sakince çok oturdum, ikinci oğlum 4 yaşında, çok hoşuna gitti, şimdi onu her zaman buraya getirmesini söyledi, servis mükemmel, oğluma saçını kestirirken masaj yaptırdım, her şey en üst düzeyde süper, ustaların hepsi de cana yakın, resepsiyondaki kız çok hoş, su, kahve, çay teklif etti "
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-08T13:58:55.200Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "13996387_2a00000194e5db419049c2941fcf5b0dc92f",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13996387/2a00000194e5db419049c2941fcf5b0dc92f/{size}",
+                        "createdTime": 1739023140682,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Зебо Т.",
+                            "publicId": "4hcy7v2ay3bp82fbkc1twda59c",
+                            "imageUrlTemplate": "",
+                            "updateTime": 1739023140682,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    },
+                    {
+                        "type": "photo",
+                        "id": "14382555_2a00000194e5db369a30134925c3adadb940",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14382555/2a00000194e5db369a30134925c3adadb940/{size}",
+                        "createdTime": 1739023137865,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Зебо Т.",
+                            "publicId": "4hcy7v2ay3bp82fbkc1twda59c",
+                            "imageUrlTemplate": "",
+                            "updateTime": 1739023137865,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": [
+                    {
+                        "type": "video",
+                        "id": "7417007205396031692",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-vh/5104943/2a00000194edd9551c60a6aff8c7bd96635c/orig",
+                        "videoUrl": "https://frontend.vh.yandex.ru/player/vzKgknsGA7mY",
+                        "size": {
+                            "width": 1080,
+                            "height": 1920
+                        },
+                        "createdTime": 1739023135607,
+                        "status": "ACCEPTED"
+                    }
+                ]
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за доверие и честный отзыв! Рады, что попали в точку с вашим стилем. Cult — это про детали, чистоту и атмосферу. До встречи на следующей стрижке!",
+                    "updatedTime": "2025-03-24T17:45:08.453Z"
+                },
+                "reviewId": "E9dAdXZHCblTr89oo0IiH_Fhx8hhHPdVJ",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Абдурахмон Мирзарасулов",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "2pyt0nfaajpxj8zqjy266f9fww",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "На днях я впервые обратилась к вам за стрижкой, но я действительно довольна! Техника была на высшем уровне, и я попросила вас внимательно выслушать желаемый стиль, и все получилось лучше, чем ожидалось. Я чувствую, что мне удалось создать стиль, который подходит мне больше всего, предложив варианты, соответствующие типу волос и форме головы.\n\nКроме того, внутри магазина было чисто, а атмосфера, в которой можно расслабиться, была самой лучшей. Персонал также добрый и уютный, и я хотел бы еще раз обратиться к вам.\n\nЕсли вы ищете мужскую стрижку, то это определенно тот салон, который вы можете порекомендовать! Пожалуйста, посетите нас один раз.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "The other day, I asked you for a haircut for the first time, but I'm really happy! The technique was top notch, and I asked you to listen carefully to the desired style, and everything turned out better than expected. I feel like I've managed to create the style that suits me the most by offering options that match my hair type and head shape.\n\nIn addition, the inside of the store was clean, and the atmosphere in which to relax was the best. The staff is also kind and cozy, and I would like to address you once again.\n\nIf you are looking for a men's haircut, then this is definitely the salon you can recommend! Please visit us once.",
+                    "tr": "Geçen gün saç kesimi için ilk kez size ulaştım ama gerçekten memnunum! Teknik birinci sınıftı ve sizden istediğiniz stili dikkatlice dinlemenizi istedim ve her şey beklenenden daha iyi çıktı. Saç tipine ve kafa şekline uygun seçenekler sunarak bana en uygun stili yaratmayı başardığımı hissediyorum.\n\nAyrıca mağazanın içi temizdi ve rahatlayabileceğiniz atmosfer en iyisiydi. Personel de nazik ve rahat ve size bir kez daha hitap etmek istiyorum.\n\nErkek saç kesimi arıyorsanız, bu kesinlikle tavsiye edebileceğiniz bir salon! Lütfen bizi bir kez ziyaret edin."
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-20T13:21:26.483Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Здравствуйте! Благодарим за тёплые слова и доверие, нам очень приятно, что вы высоко оценили работу нашего барбершопа. Мы стараемся создать уютную атмосферу и обеспечить качественный сервис для каждого клиента. Рады слышать, что наш специалист оставил у вас приятные впечатления. Ждём вас снова!",
+                    "updatedTime": "2025-01-07T10:39:57.750Z"
+                },
+                "reviewId": "LzFpQEIOkmcIFWbyFnRQzgATpc__nv",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Zafar",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/65952/IHybM7PZnnthLLfdhXhCdNhxok-1/{size}",
+                    "professionLevel": "Знаток города 5 уровня",
+                    "publicId": "xrumjc26u4btjz4cxhmk4fjprr",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Пришёл впервые, не было никаких ожиданий. Был приятно удивлён: классный сервис, вежливый и приветливый персонал. \nИнтерьер замечательный, без лишних деталей. Приятно находиться в данном барбешопе.\nСпециалист, который меня стриг - мастер своего дела, посоветовал мне стрижку, подсказал как лучше ухаживать за волосами. Всем советую! Цены ожидаемо на уровне барбершопов.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I came for the first time, there were no expectations. I was pleasantly surprised: great service, polite and friendly staff. \nThe interior is wonderful, without unnecessary details. It's nice to be in this barbeshop.\nThe specialist who cut my hair is a master of his craft, advised me on a haircut, suggested how to take better care of my hair. I advise everyone! Prices are expected to be at the barbershop level.",
+                    "tr": "İlk kez geldim, beklenti yoktu. Hoş bir sürpriz oldu: harika hizmet, kibar ve güler yüzlü personel. \nİç mekan, gereksiz detaylar olmadan harika. Bu barbeşopta olmak güzel.\nBeni kestiren uzman - işinin ustası, bana saç kesimini tavsiye etti, saçıma en iyi nasıl bakacağımı önerdi. Herkese tavsiye ederim! Fiyatlar berber düzeyinde bekleniyor."
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-04T10:02:55.053Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за такой отзыв",
+                    "updatedTime": "2025-11-13T09:47:10.610Z"
+                },
+                "reviewId": "qVngYYZYhSM5Jzpko0TXDD8or0JHkO",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "SHOX",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/35885/4eSpAUHWdl5kgXhAApTwibSyc4-1/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "n94z8f7zvjkcj35j8nparzufaw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный мужской салон! Очень доволен обслуживанием и качеством стрижек. Мастерство на высшем уровне, атмосфера приятная, а персонал заботится о каждом клиенте. Определённо рекомендую!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Great men's salon! I am very satisfied with the service and the quality of the haircuts. The craftsmanship is top notch, the atmosphere is pleasant, and the staff takes care of every customer. I definitely recommend it!",
+                    "tr": "Harika erkek salonu! Saç kesimlerinin hizmetinden ve kalitesinden çok memnunum. İşçilik birinci sınıf, atmosfer hoş ve personel her müşteriyi önemsiyor. Kesinlikle tavsiye ederim!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T16:45:50.018Z",
+                "reactions": {
+                    "likes": 2,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "17679358_2a0000019a77500fb94801a600114557afa5",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17679358/2a0000019a77500fb94801a600114557afa5/{size}",
+                        "createdTime": 1762938327916,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "SHOX",
+                            "publicId": "n94z8f7zvjkcj35j8nparzufaw",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/35885/4eSpAUHWdl5kgXhAApTwibSyc4-1/{size}",
+                            "updateTime": 1762938327916,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Благодарим за ваш отзыв",
+                    "updatedTime": "2025-10-07T11:43:07.363Z"
+                },
+                "reviewId": "eIHto3T_AoTg6-WDseiBN1jHqyUPLtn",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Dilovar Abduazimov",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/50595/U5COp9bBTLTSmB3GIrN4IhK5YI4-1570437626/{size}",
+                    "professionLevel": "Знаток города 10 уровня",
+                    "publicId": "ptzc38zj5jvmcfgym332ayr08m",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Всё на высшем уровне, отдельное спасибо всем мастерам которые там работают, все очень любезные, дображелательные, и конечно же спецы своего дела. Отдельно спасибо за игры которые проводят вовремя ожидания.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Everything is at the highest level, special thanks to all the craftsmen who work there, all very kind, benevolent, and of course, experts in their field. Special thanks for the games that spend waiting time.",
+                    "tr": "Her şey en üst düzeyde, orada çalışan tüm ustalara özel teşekkürler, hepsi çok cana yakın, cana yakın ve elbette işlerinin uzmanlarıdır. Ayrıca, zamanında bekleyen oyunlar için teşekkür ederiz."
+                },
+                "rating": 5,
+                "updatedTime": "2025-07-31T12:27:26.518Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 2,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за ваш потрясающий отзыв! Мы рады, что вы остались в восторге от стрижки в нашем барбершопе и оценили профессионализм наших мастеров, которые всегда учитывают пожелания клиентов. Приходите к нам снова для качественного сервиса и стильного образа — мы с нетерпением ждем вас!",
+                    "updatedTime": "2024-12-29T12:13:34.638Z"
+                },
+                "reviewId": "4bfUm7HmJVwQZJBS_7k8fjaj_zqC8R65",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Низомиддин н",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "g0923uh7xrwxxe5w17d4upxryr",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Недавно посетил этот барбершоп и остался в полном восторге! Профессионалы своего дела, мастера учли все мои пожелания и сделали стильную стрижку. Атмосфера уютная, персонал дружелюбный. Определенно вернусь снова. Рекомендую всем, кто ценит качественный сервис и отличный результат!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I recently visited this barbershop and was absolutely delighted! The professionals in their field, the masters took into account all my wishes and made a stylish haircut. The atmosphere is cozy, the staff is friendly. I will definitely come back again. I recommend it to everyone who appreciates high-quality service and excellent results!",
+                    "tr": "Geçenlerde bu kuaförü ziyaret ettim ve tamamen memnun kaldım! İşlerinin uzmanları, ustaları tüm isteklerimi dikkate aldılar ve şık bir saç kesimi yaptılar. Atmosfer rahat ve personel dost canlısı. Kesinlikle tekrar döneceğim. Kaliteli hizmeti ve mükemmel sonucu takdir eden herkese tavsiye ederim!"
+                },
+                "rating": 5,
+                "updatedTime": "2024-12-09T14:49:12.459Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за такой отзыв",
+                    "updatedTime": "2025-11-13T09:45:29.593Z"
+                },
+                "reviewId": "55_8nwlr8DqqJBjEIMvFXcBK9-epIs",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Мухаммадали Д.",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "6fjr0w1vb21m31rrx8mqd50bk8",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень классный барбершоп,барберы профессионалы своего дела, девушка на ресепшене очень вежливая и кофе у них вкусное да и вообще очень вайбовое место ! Теперь я только тут ! ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's a very cool barbershop, the barbers are professionals in their field, the girl at the reception is very polite and their coffee is delicious, and in general it's a very friendly place! Now I'm just here! ",
+                    "tr": "Çok havalı berber, berberler işlerinin profesyonelleri, resepsiyondaki kız çok kibar ve kahveleri lezzetli ve aslında çok havadar bir yer! Şimdi ben sadece buradayım ! "
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T09:28:46.051Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за вашу оценку",
+                    "updatedTime": "2025-11-13T09:47:49.317Z"
+                },
+                "reviewId": "Ks2xzfO0XfyCK-3BNEhwG-SvpNPS8DgHP",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Абдурахмон Насруллаев",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/68143/0j-1/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "9b16vgh2ba9em94t9hnbvr6hr0",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Один из лучших барбершопов в Ташкенте, персонал, обстановка и профессионализм на высшем уровне. Массажное кресло и PlayStation очень кстати. Хотелось бы добавить профессионализм барьера Абдухамида, очень нравится как он стрижет ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "One of the best barbershops in Tashkent, the staff, the atmosphere and the professionalism are at the highest level. A massage chair and a PlayStation are very useful. I would like to add the professionalism of Barrier Abdukhamid, I really like the way he cuts his hair. ",
+                    "tr": "Taşkent'teki en iyi berberlerden biri, personeli, ortamı ve profesyonelliği birinci sınıftır. Masaj koltuğu ve PlayStation çok kullanışlıdır. Abdühamid'in bariyerinin profesyonelliğini eklemek isterim, kesilme şeklini gerçekten beğendim "
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:44:21.067Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отзыв, будем рады следующему вашему визиту) ",
+                    "updatedTime": "2025-05-06T07:40:31.594Z"
+                },
+                "reviewId": "9S-vBpyOy-uTQwugBm5azWni1PI3dIQ",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Контроль Разума",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/60687/JhmMbp2NQwKBTtczMIcXz40Eym0-1/{size}",
+                    "professionLevel": "Знаток города 7 уровня",
+                    "publicId": "rxn160vd599e74w50p6c985qug",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Потрясающие место, все на высшем уровне, очень понравилось обслуживание и мастерство. Ездил с сыном удобно, что он мог поиграть в ГТА. Отдельно хотел бы отметить массажные кресла и то, что основатель большой молодец и непосредственно сам находился на месте. Привет из Казахстана. Процветания вам!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "The place is amazing, everything is top notch, I really liked the service and the craftsmanship. I traveled with my son conveniently, so he could play GTA. I would also like to mention the massage chairs and the fact that the founder did a great job and was on the spot himself. Greetings from Kazakhstan. Prosperity to you!",
+                    "tr": "Muhteşem yer, her şey birinci sınıf, hizmet ve işçilikten çok keyif aldım. GTA oynayabileceği için oğluyla rahatça seyahat ettim. Ayrı olarak, masaj koltuklarına ve kurucunun harika bir iş çıkardığını ve doğrudan yerinde olduğunu belirtmek isterim. Kazakistan'dan selamlar. Size refah!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-04-18T10:51:37.075Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "15167717_2a000001964886455d257ccbbb1f854ac2d3",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15167717/2a000001964886455d257ccbbb1f854ac2d3/{size}",
+                        "createdTime": 1744973482541,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Контроль Разума",
+                            "publicId": "rxn160vd599e74w50p6c985qug",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/60687/JhmMbp2NQwKBTtczMIcXz40Eym0-1/{size}",
+                            "updateTime": 1744973482541,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отзыв",
+                    "updatedTime": "2025-11-13T09:47:39.441Z"
+                },
+                "reviewId": "ANVd5iVtMW9DG81mHTi2uCWjL-kW1wD_",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Otabek Mehmonaliev",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/31078/0e-1/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "vm9zeurb5zkpdbgmeyjmj25aqr",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный барбершоп. Меня отлично постригли, и я вышел довольным стрижкой.  Ещё там приятная атмосфера и всё  чисто. Cult- отличный выбор",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Great barbershop. I got a great haircut, and I came out happy with the haircut.  It also has a pleasant atmosphere and everything is clean. Cult is an excellent choice",
+                    "tr": "Harika bir berber. Saçımı mükemmel bir şekilde kestiler ve saç kesiminden memnun kaldım.  Ayrıca hoş bir atmosfer var ve her şey temiz. Cult mükemmel bir seçimdir"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:51:06.941Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за ваш отзыв! Мы рады, что вам понравилась комфортная обстановка нашего барбершопа, включая уютные массажные кресла и приветливых барберов. Приходите к нам снова через месяц для стильной стрижки и наслаждайтесь атмосферой с PS5 и напитками — мы всегда рады видеть вас!",
+                    "updatedTime": "2024-12-29T12:23:21.830Z"
+                },
+                "reviewId": "L2CNPl7aMOMSqgkofnrxlGo6JJhQy9e",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Руслан Андреев",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/45131/0r-8/{size}",
+                    "professionLevel": "Знаток города 5 уровня",
+                    "publicId": "0djrk992vuvfgdzjh92bk5g2p4",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Профессионалы своего дела! Уютное заведение, крутые массажные кресла, комфортная обстановка, приветливые барберы, PS5 и напитки для гостей. Подстригли отлично, вернусь через месяц.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Professionals in their field! A cozy place, cool massage chairs, a comfortable atmosphere, friendly barbershops, PS5 and drinks for guests. They cut it perfectly, I'll be back in a month.",
+                    "tr": "Kendi işlerinin uzmanları! Rahat bir kurum, havalı masaj koltukları, konforlu bir ortam, misafirperver berberler, ps5'ler ve konuklar için içecekler. Mükemmel bir şekilde kestiler, bir ay sonra döneceğim."
+                },
+                "rating": 5,
+                "updatedTime": "2024-12-02T17:01:45.979Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "14005436_2a000001938852212457ee519874f8b62c48",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14005436/2a000001938852212457ee519874f8b62c48/{size}",
+                        "createdTime": 1733158904910,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Руслан Андреев",
+                            "publicId": "0djrk992vuvfgdzjh92bk5g2p4",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/45131/0r-8/{size}",
+                            "updateTime": 1733158904910,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за Ваш отзыв! 😊 Мы очень рады, что Вы остались довольны визитом в наш барбершоп Cult и работой мастера Мухриддина. Его профессионализм и внимание к деталям действительно заслуживают высокой оценки, и мы гордимся, что он является частью нашей команды.\n\nВаши слова — лучшая награда для нас! Ждём Вас снова, чтобы снова подарить Вам идеальный результат и приятные эмоции! 💈✨\n\n",
+                    "updatedTime": "2025-03-17T15:45:10.529Z"
+                },
+                "reviewId": "JYmkFqu7Yid9K7jOxosY45Tl8Zs9oP",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Madjid J.",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "mer1tz18k9x7xn4kq2auz7j8vw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Крутое место, опытные специалисты с большим опытом зарубежом. Мухриддину отдельное спасибо, так чисто, аккуратно и комфортно меня еще никогда не стригли.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "A cool place, experienced specialists with extensive experience abroad. Special thanks to Muhriddin, I've never had my hair cut so cleanly, neatly and comfortably.",
+                    "tr": "Harika bir yer, yurtdışında geniş deneyime sahip deneyimli uzmanlar. Muhriddin'e özel teşekkür ederim, bu kadar temiz, temiz ve rahat bir şekilde saçımı hiç kesmediler."
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-16T05:27:29.125Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш потрясающий отзыв! Мы рады, что вы остались в полном восторге от услуг нашего барбершопа и оценили комфортную атмосферу, а также профессионализм мастера Мухриддина. Приходите к нам снова, чтобы создать новый стиль и насладиться качественным обслуживанием — мы всегда готовы помочь вам выглядеть наилучшим образом!",
+                    "updatedTime": "2024-12-29T12:20:01.886Z"
+                },
+                "reviewId": "6YN5T1huiJh3vSalYDxDzJ2Gi5ZrMy7",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Tamerlan Milano",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/60687/LVjJmpTtdUOVdUqQM2V1v0iWoSY-1/{size}",
+                    "professionLevel": "Знаток города 6 уровня",
+                    "publicId": "09q07g7qh6qde49dmq6k3w6wmc",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Стиль — это точно про это место! Очень комфортно а главное качественные услуги! Если говорить о Barbershop то это точно №1🔥 Спасибо Мухриддин за новый образ ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Style is definitely about this place! It is very comfortable and, most importantly, high-quality services! If we talk about Barbershop, then this is definitely No. 1. Thank you Muhriddin for the new image ",
+                    "tr": "Stil kesinlikle bu yerle ilgili! Çok rahat ve en önemlisi kaliteli hizmetler! Berberden bahsediyorsak, bu kesinlikle 1 numara Мух Muhriddin'e yeni imajınız için teşekkür ederim "
+                },
+                "rating": 5,
+                "updatedTime": "2024-12-02T18:00:07.580Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за оценку",
+                    "updatedTime": "2025-11-13T09:47:31.705Z"
+                },
+                "reviewId": "QviovuviZfF5Q1xt2OSBeWZPjsq8A3",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Темур Абдурашидов",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/40841/0k-6/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "rhdak7wc4eqvbmbkjpdby4kbec",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Локация очень удобная. Сам барбершоп топовый, всё на высшем уровне - персонал, мастера, обслуживание, атмосфера",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "The location is very convenient. The barbershop itself is top-notch, everything is at the highest level - staff, craftsmen, service, atmosphere",
+                    "tr": "Konum çok uygun. Berberin kendisi en üst düzeydedir, her şey en üst düzeydedir - personel, ustalar, servis, atmosfer"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:56:27.953Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "16396695_2a0000019a4f2795ea80346e8ae7a5d74e37",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16396695/2a0000019a4f2795ea80346e8ae7a5d74e37/{size}",
+                        "createdTime": 1762264586385,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Темур Абдурашидов",
+                            "publicId": "rhdak7wc4eqvbmbkjpdby4kbec",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/40841/0k-6/{size}",
+                            "updateTime": 1762264586385,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "reviewId": "8bEM_mGArhuSDcNpONImBMimSBwDlk2",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Алексей С.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/26057/0c-6/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "4x19we047xx9hzfde6apkd7f34",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Хожу в барбершоп Cult на Шота Руставели уже не первый раз — всегда отличный сервис и атмосфера. Барбер Мухриддин — настоящий профессионал своего дела: стрижка, тонирование седины, подбор оттенка — всё идеально под мой образ. Всегда подскажет, что можно попробовать по стилю, бороде или усам. Чай вкусный, обслуживание внимательное, по времени всё чётко. Теперь хожу только сюда, примерно раз в две недели. Настоящий уровень!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's not the first time I've been to barbershop Cult on Shota Rustaveli — it's always great service and atmosphere. Barber Muhriddin is a true professional in his field: haircut, toning of gray hair, selection of shade — everything is perfect for my image. He will always tell you what you can try in style, beard or moustache. The tea is delicious, the service is attentive, and the timing is clear. Now I only come here, about once a fortnight. The real level!",
+                    "tr": "Rustaveli çekimi için Cult berberine ilk kez gitmiyorum - her zaman mükemmel hizmet ve atmosfer— Berber Muhriddin işinde gerçek bir profesyonel: saç kesimi, gri saçları tonlama, gölge seçimi — her şey imajım için mükemmel. Size her zaman stil, sakal veya bıyık için neler deneyebileceğinizi söyleyecektir. Çay lezzetlidir, servis özenlidir, zamanla her şey açıktır. Şimdi sadece buraya gidiyorum, yaklaşık iki haftada bir. Gerçek seviye!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-21T13:07:21.534Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв",
+                    "updatedTime": "2025-10-07T11:43:51.022Z"
+                },
+                "reviewId": "mk8x67qqMmwPMGSZmjK6QsYQjstVNgkCR",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Alexander Kvetkin",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/56823/08v9NrLPZmqYiMSJVSim4ThfVF0-1/{size}",
+                    "professionLevel": "Знаток города 6 уровня",
+                    "publicId": "2281enh9djdrn4ytgfwwzt19fw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный Барбершоп! Хорошее обслуживание и прекрасные мастера! Отдельное спасибо мастеру Бахрому! ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Great Barbershop! Good service and excellent craftsmen! Special thanks to Master Fringe! ",
+                    "tr": "Harika Berber! İyi hizmet ve mükemmel ustalar! Usta Saçaklara özel teşekkürler! "
+                },
+                "rating": 5,
+                "updatedTime": "2025-06-07T09:05:18.204Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Вячеслав, спасибо за Ваш яркий и позитивный отзыв! 😊 Мы очень рады, что Вы оценили нашу атмосферу, профессионализм барберов и наш девиз — он действительно отражает нашу философию. Для нас важно, чтобы каждый клиент чувствовал себя комфортно и уходил не только с идеальной стрижкой, но и с отличным настроением!\n\nВаши слова вдохновляют нас становиться ещё лучше. Ждём Вас снова в Cult, чтобы снова подарить Вам незабываемый опыт! 💈✨",
+                    "updatedTime": "2025-03-17T15:46:04.232Z"
+                },
+                "reviewId": "RP7-hwffxq1ns-mujVxdm2ENXZo8aYLk",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Вячеслав Ким",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/25817/0o-2/{size}",
+                    "professionLevel": "Знаток города 9 уровня",
+                    "publicId": "t72hk5cnw2f2p4r59h5ck169mr",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "«ТЫ НЕ СТРАШНЫЙ, просто не нашел своего барбера», такая вот вывеска у ребят) вполне оправданная барберы отличные, атмосфера топ. Есть все что нужно, и для ожидания и для того чтобы стать симпатичнее)) 10/10 ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "\"YOU'RE NOT SCARY, you just haven't found your barber,\" that's the sign the guys have) quite justified, the barbers are great, the atmosphere is top. There is everything you need, both to wait and to become prettier)) 10/10 ",
+                    "tr": "\"Korkunç değilsin, sadece berberini bulamadın\", burada çocuklar için böyle bir işaret var) oldukça haklı berberler mükemmel, atmosfer en iyisi. Hem beklemek hem de daha güzel olmak için ihtiyacınız olan her şey var)) 10/10 "
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-14T07:58:42.285Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш тёплый отзыв! 😊 Мы очень рады, что вы оценили профессионализм Бахрома и доброжелательность Робии. Для нас важно, чтобы каждый клиент чувствовал себя комфортно и получал не только качественную услугу, но и приятные эмоции. Обязательно передадим ваши слова нашим мастерам — это лучшая мотивация для нас! Ждём вас снова в бербершопе Cult! 💈✨",
+                    "updatedTime": "2025-03-10T15:45:52.279Z"
+                },
+                "reviewId": "XL1u7ib3yhIUZym1hAIHIFVUj4RuvZM",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Дина Бакаева",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/30061/GMrbMXznzIVRJCsqZ15J9wxUs-1/{size}",
+                    "professionLevel": "Знаток города 12 уровня",
+                    "publicId": "0mpnvzkkw8hk0304k0gbrytx80",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличное заведение, где мастер чувствует настроение своего клиента. Спасибо Бахрому за его профессионализм, а Робие за доброжелательное и терпеливое отношение к посетителям",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "A great place where the master feels the mood of his client. Thanks to Fringe for his professionalism, and Robie for his friendly and patient attitude towards visitors.",
+                    "tr": "Ustanın müşterisinin ruh halini hissettiği mükemmel bir kurum. Profesyonelliği için Saçaklara, ziyaretçilere karşı güler yüzlü ve sabırlı tavrı için çekingenliğe teşekkür ederiz"
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-07T10:38:01.733Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за ваш отзыв! Мы рады, что стрижка вашего сына и уровень сервиса оправдали ваши ожидания. Наша команда всегда стремится предоставить качественные услуги по доступным ценам, и мы с нетерпением ждем вас снова в нашем барбершопе!",
+                    "updatedTime": "2025-01-13T10:44:33.422Z"
+                },
+                "reviewId": "jM5i2CTKQ4RBxsmyTdxSw2GplfClmd4",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "nazokat abrorova",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "t4ttk81xr0ghd99pg8d6ktpxxr",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Я на днях в этом салоне стригла сына😍 \nХочу поблагодарить вас за классную стрижку и за сервис все на высшем уровне и совсем не дорого 👌",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I had my son's hair cut the other day at this salon.😍 \nI want to thank you for the cool haircut and for the service, everything is top-notch and not expensive at all.",
+                    "tr": "Geçen gün bu salonda oğlumun saçını kestim \nHavalı saç kesimi ve hizmetiniz için size teşekkür etmek istiyorum, her şey birinci sınıf ve hiç de pahalı değil"
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-11T13:42:58.517Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за вашу оценку",
+                    "updatedTime": "2025-11-13T09:44:15.700Z"
+                },
+                "reviewId": "f8d3JWR0_V4UI61bflpugQ-oNpiXwG3V",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Shohjahon A.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/6214067/MgaAFqNaNxE45myB3tcWI4tke5A-1/{size}",
+                    "professionLevel": "Знаток города 6 уровня",
+                    "publicId": "1qwk6q42xkukyf816jky3e6gzm",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Делаю стрижку у своего мастера уже более 5 ти лет. Само место тоже приятное, есть плейка, чай кофе, в общем как дома.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I've been getting my hair cut by my master for over 5 years now. The place itself is also pleasant, there is a snack, tea and coffee, just like at home.",
+                    "tr": "5 yıldan fazla bir süredir ustamla saç kesimi yapıyorum. Yerin kendisi de hoş, genel olarak evde olduğu gibi bir tabak, çay kahvesi var."
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-05T05:35:41.892Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв! Мы рады, что вам понравилась уютная атмосфера нашего барбер шопа и доброжелательный персонал, который всегда готов предложить чай или кофе. ☕✂️ Мастер Бахром действительно знает свое дело, и мы уверены, что вы остались довольны своей стрижкой! 💈 Обязательно приходите к нам снова – мы всегда рады видеть вас! 😄",
+                    "updatedTime": "2025-02-17T21:41:37.589Z"
+                },
+                "reviewId": "Z1XnKRStLWN_HDptJIoSZDsPV3HRwCS1",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Аброр А",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/45131/0f-5/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "d83ze6cxvap27ztzfn3yyjuc98",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Место очень уютное,персонал очень доброжелателен сразу предложили чай кофе стригся у мастера Бахрома он знает свое дело,всем советую ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "The place is very cozy, the staff is very friendly, they immediately offered tea and coffee, he got a haircut from the master of the Fringe, he knows his business, I advise everyone ",
+                    "tr": "Yer çok rahat, personel çok cana yakın hemen çay teklif ettiler kahve saçını ustadan kestiler İşini biliyor, herkese tavsiye ederim "
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-15T15:40:56.851Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за ваш отзыв, Гулнур! Мы рады слышать, что атмосфера нашего барбершопа и профессионализм наших мастеров произвели на вас положительное впечатление. С нетерпением ждем вас и вашего сына снова, чтобы продолжать радовать вас качественными услугами!",
+                    "updatedTime": "2025-01-13T10:45:56.946Z"
+                },
+                "reviewId": "wZEGx2pR1t9DK6gMu-zgmLSS4J99lh",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Гулнур Умургазина",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/56823/0g-7/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "7h1q4aga037wmd9r4bh0ayuew8",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "В этот барбершоп повела сына и была приятно удивлена, атмосфера супер, барберы очень приятные и мастера своего дела!!!👍",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I took my son to this barbershop and was pleasantly surprised, the atmosphere is super, the barbers are very pleasant and masters of their craft!!!👍",
+                    "tr": "Oğlumu bu berberliğe götürdü ve hoş bir şekilde şaşırdım, atmosfer süper, berberler çok hoş ve zanaatlarının ustaları!!!👍"
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-11T13:53:51.120Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв",
+                    "updatedTime": "2025-10-07T11:42:39.469Z"
+                },
+                "reviewId": "An3QbeCE3PQBJJDvpOTfWJeoWJl-5i8",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "KASHlux C.",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "2q0m6ad4x52878fwvyx6y6pt5c",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличное заведение. Уровень барберов на высоте. Место где ты становишься красивее",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's a great place. The barbers' level is excellent. A place where you become more beautiful",
+                    "tr": "Harika bir kurum. Berberlerin seviyesi yüksek. Daha güzelleştiğin yer"
+                },
+                "rating": 5,
+                "updatedTime": "2025-08-29T15:23:25.319Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Ваш отзыв — это настоящий заряд энергии и позитива для всей нашей команды! Спасибо за такие теплые слова и высокую оценку работы нашего барбера Бахрома. Мы гордимся, что у нас работают настоящие профессионалы, которые вкладывают душу в свое дело.\n Ваше доверие и рекомендации для нас бесценны!\n\nБудем рады видеть вас снова в Cult. Спасибо, что выбрали нас!",
+                    "updatedTime": "2025-02-24T14:05:43.810Z"
+                },
+                "reviewId": "bmsz9NkKct1xz-5nEaN4fD6Uu7NpKn",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Javlon M.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/25817/0m-4/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "vg9hr680x4qxnmf3y75q0ahtwc",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Я был сегодня у самого лучшего барбера в городе Баха,от души спасибо брат, советую всем,все записывайтесь к барберу Бахром ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I visited the best barber in the city of Bach today, thank you from the bottom of my heart, brother, I advise everyone, everyone sign up for a barber Fringe ",
+                    "tr": "Bugün Baja şehrinin en iyi barber'indeydim, içtenlikle teşekkür ederim kardeşim, herkese tavsiye ederim, hepiniz Saçaklı Barber'e kaydolun "
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-19T17:50:38.686Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв! 😊 Мы очень рады, что вам понравилось у нас, и вы остались довольны работой наших мастеров. Для нас важно, чтобы каждый клиент не только получил качественную услугу, но и приятно провёл время. Будем ждать вас снова в бербершопе Cult! 💈✨\n\n",
+                    "updatedTime": "2025-03-10T15:44:50.390Z"
+                },
+                "reviewId": "9xyPy9-Xs8zVZs1k8jbjCxiBxPOl9yV",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "шероз шарипов",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/26311/0c-2/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "1qr5tek09jxgrhcqjd3d8twpe0",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Хорошие и вежливые Мастера , хорошо делают свою работу , приятно приходить вроде просто стрижка а отдохнуть приятно провести время ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Good and polite Craftsmen , they do their job well , it's nice to come, like just a haircut and have a nice time. ",
+                    "tr": "İyi ve kibar ustalar, işlerini iyi yapıyorlar, sadece saç kesimi gibi görünmek güzel, dinlenmek güzel zaman geçiriyor "
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-07T17:27:51.903Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отклик",
+                    "updatedTime": "2025-11-13T09:47:23.720Z"
+                },
+                "reviewId": "Zsus_dO-YfRCyK0176h6ol4gaJdQI9x",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Javlon Yuldashev",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "cvnqyyzqepkk0u2rdc538x84xw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Руку целовал таких барберов. Они прям профи своего дела и плюс атмосфера там классная ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I've kissed the hand of such barbers. They're professionals in their field, and plus the atmosphere there is great. ",
+                    "tr": "Böyle berberlerin elini öptü. Onlar doğrudan işlerinin profesyonelleri ve ayrıca oradaki atmosfer harika "
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T14:33:26.322Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Огромное спасибо за такие тёплые слова! ❤️ Для нас очень важно, чтобы каждый гость уходил не просто довольным, а по-настоящему вдохновлённым. Ваша оценка — лучшая награда для нашей команды профессионалов! 😊 Ждём вас снова в Cult — будем рады продолжить радовать вас крутыми стрижками и атмосферой. До встречи! ",
+                    "updatedTime": "2025-04-03T15:07:08.690Z"
+                },
+                "reviewId": "fYPHF2lYDtLyOvpRaZ2bVm2HX_P-joT2",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "санобар якубова",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/28053/0e-3/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "v433yth6p10kvgxhu4y7keyjrw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Вы превзошли все наши ожидания, нам очень понравилось. Сразу видно что работают профессионалы. Будем вашими постоянными клиентами. Большое Спасибо!! ❤️",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "You have exceeded all our expectations, we really enjoyed it. It is immediately clear that professionals are working. We will be your regular customers. thank you very much!! ❤️",
+                    "tr": "Tüm beklentilerimizi aştınız, biz çok beğendik. Profesyonellerin çalıştığı hemen belli oluyor. Düzenli müşterileriniz olacağız. Çok teşekkür ederiz!! ❤️"
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-31T14:30:53.616Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо большое за ваш отзыв! 💖 Мы очень рады, что вам понравилось у нас в барбершопе Cult, и что вы оценили работу нашего мастера Бахрома — он действительно профессионал своего дела! 😊\n\nДля нас важно, чтобы каждый клиент чувствовал себя комфортно и уходил с идеальной стрижкой и хорошим настроением. Ждём вас снова в гости, чтобы снова подарить вам отличный сервис и дружелюбную атмосферу! 💈✨ До встречи! 💖",
+                    "updatedTime": "2025-03-04T19:21:26.776Z"
+                },
+                "reviewId": "VKy2HwpuO0RTHqtVWMIYIP3WuWAYjaSt",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Paul Choi",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/41409/enc-9b7f1dfa8e4cece0dcdf62d6eb3d09261b4937b1d8d3ea1ebfb03c40382a9eca/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "gm0pvgrxh5ph4r4j5gkuny6bvg",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличное место, где прекрасно стригут, с дружелюбной атмосферой! Мастер Бахром — топ! ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's a great place to get a haircut, with a friendly atmosphere! Master of the Fringe — top! ",
+                    "tr": "Samimi bir atmosfere sahip, mükemmel bir şekilde kesildikleri harika bir yer! Usta Saçak - üst! "
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-01T09:44:03.675Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 1,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отзыв, будем рады следующему вашему визиту) ",
+                    "updatedTime": "2025-05-06T07:40:44.763Z"
+                },
+                "reviewId": "VFNRHeB0r1MylMpWsllEJXoF5LqB0aK",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Парвиз Собиров",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "hv4qu6zrnv2k3vr1xngh4zvwgg",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличная мужская атмосфера, интересные беседы и люди. Опыт мастеров на высшем пилотаже. Советую. Молодцы бойцы CULT",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Great masculine atmosphere, interesting conversations and people. The experience of masters in aerobatics. Recommend. Well done CULT fighters",
+                    "tr": "Harika erkeksi bir atmosfer, ilginç sohbetler ve insanlar. Ustaların akrobaside deneyimi. Tavsiye etmek. Aferin kültün savaşçıları"
+                },
+                "rating": 5,
+                "updatedTime": "2025-04-06T17:59:29.211Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "reviewId": "gI-a5rD9wVwnhL5G9SDpR42CIb1JOZz7u",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Авазбек М.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/47747/3X9fr6nAVOBkm9nXEN1kySGXWUY-1/{size}",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "eq4rft0v7bg302mu21z3pg22f8",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный барбершоп, вежливый персонал\nНе зря не пожалел, что поменял предыдущий на этот. Рекомендую тем кто давно искал достойную замену",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Excellent barbershop, courteous staff\nNo wonder I didn't regret changing the previous one to this one. I recommend it to those who have been looking for a worthy replacement for a long time",
+                    "tr": "Mükemmel berber, kibar personel\nBir öncekini bununla değiştirdiğim için boşuna pişman olmadım. Uzun zamandır değerli bir yedek arayanlara tavsiye ederim"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-21T14:21:07.265Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "16341471_2a0000019aa6ca6b2860e1b56b1533393c12",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16341471/2a0000019aa6ca6b2860e1b56b1533393c12/{size}",
+                        "createdTime": 1763734877469,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Авазбек М.",
+                            "publicId": "eq4rft0v7bg302mu21z3pg22f8",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/47747/3X9fr6nAVOBkm9nXEN1kySGXWUY-1/{size}",
+                            "updateTime": 1763734877469,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отзыв",
+                    "updatedTime": "2025-11-13T09:44:23.952Z"
+                },
+                "reviewId": "7_NgfGS5cMgRygaU_aDGyEwNjqQkvIE",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Feruzbek Rustamov",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 4 уровня",
+                    "publicId": "xu2ud86v4vuugqa3m11uwuq774",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "стиль, вайб, дружный персонал и индивидуальный подход все вместе в одном месте, реально культовый ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "style, vibe, friendly staff and individual approach all together in one place, really iconic ",
+                    "tr": "stil, vibe, güler yüzlü personel ve bireysel yaklaşım hep birlikte tek bir yerde, gerçekten ikonik "
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-12T10:44:06.337Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Добрый день! Спасибо за ваш отзыв и такие приятные слова! Мы очень рады, что вам понравилось у нас в барбершопе \"Cult\n\". Наши мастера действительно стараются делать свою работу на высшем уровне, и ваша оценка — лучшая награда для нас! Будем ждать вас снова с большим удовольствием! 😊",
+                    "updatedTime": "2025-03-07T16:17:21.749Z"
+                },
+                "reviewId": "basJKZNGr09mFTQ1ZCGEa3jyKpCA90",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "karyabarya",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/25817/TndRt5uHCewEQwUZKwMrxWuS6FA-1/{size}",
+                    "professionLevel": "Знаток города 10 уровня",
+                    "publicId": "eu5jjem7ppy0gxknr04qvyvdx8",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный барбершоп.\nМастера знают свое дело. Сервис шикарный.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Great barbershop.\nThe craftsmen know their job. The service is great.",
+                    "tr": "Harika bir berber.\nUstalar işlerini biliyorlar. Servis muhteşem."
+                },
+                "rating": 5,
+                "updatedTime": "2025-03-04T18:11:28.825Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за вашу оценку",
+                    "updatedTime": "2025-11-13T09:47:41.079Z"
+                },
+                "reviewId": "VrIkL-tw-W1Ga6DlyE6RnP6MiqzM6DJWL",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Omonullokhon Toshpulatov",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/40841/fKzZNLh2CavHOMZGGFaEmI4ZBOM-1/{size}",
+                    "professionLevel": "Знаток города 6 уровня",
+                    "publicId": "nqynuwxbpcrge0t00j63qyyrbc",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень хорошая места, и аккуратно работает и цена себя стоящая. Стильна стригуть всем советую.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Very good location, and works neatly and the price is worth it. I advise everyone to get a stylish haircut.",
+                    "tr": "Çok güzel bir yer ve düzgün çalışıyor ve maliyeti buna değer. Herkese saçını kesmesini şık bir şekilde tavsiye ederim."
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T13:50:49.007Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за вашу рекомендацию! Мы рады слышать, что вам понравилась атмосфера и обслуживание в нашем барбершопе. С нетерпением ждем вас снова, чтобы продолжать радовать вас качественными услугами!",
+                    "updatedTime": "2025-01-13T10:50:15.322Z"
+                },
+                "reviewId": "n4w-XSqVzEUC67CSJsBPGpkX4y5v0VVxl",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Jakhongir Ganiev",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/29310/0o-6/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "5563m11x7wbgenbe4ad7xkrptw",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Рекомендую! Атмосфера супер,классная обстановка, великолепное обслуживание.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I recommend it! The atmosphere is super, the setting is cool, the service is great.",
+                    "tr": "Tavsiye ederim! Atmosfer süper, havalı ortam, harika hizmet."
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-11T15:57:08.528Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо вам огромное за такой теплый и искренний отзыв! Мы очень рады, что вы остались довольны работой нашего специалиста. Для нас важно, чтобы каждый клиент уходил с идеальной стрижкой и отличным настроением.\n\nВаши слова — лучшая награда для нас и подтверждение того, что мы движемся в правильном направлении. Мы обязательно передадим вашу благодарность нашему мастеру — он действительно вкладывает душу в свою работу.\n\nСпасибо за вашу рекомендацию! Будем рады видеть вас снова в нашем барбершопе Cult. ",
+                    "updatedTime": "2025-02-24T14:06:28.734Z"
+                },
+                "reviewId": "ej0qFLZy86GaMc_hqDY75N2oCkv9wX",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "FARRUX KHAMRAYEV",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/58107/0d-2/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Я уже давно стригусь у Джурабека. Он очень хороший специалист, настоящий мастер своего дела. Я рекомендую его всем. ✂🌟",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I've been getting my hair cut at Jurabek's for a long time. He is a very good specialist, a true master of his craft. I recommend it to everyone. ✂🌟",
+                    "tr": "Uzun zamandır Jurabek'te saçımı kesiyorum. O çok iyi bir uzman, işinde gerçek bir usta. Bunu herkese tavsiye ederim. ✂🌟"
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-19T15:24:20.776Z",
+                "reactions": {
+                    "likes": 0,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "13322921_2a000001951ecf83e89c76d88bbb35432fd5",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13322921/2a000001951ecf83e89c76d88bbb35432fd5/{size}",
+                        "createdTime": 1739978673173,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "FARRUX KHAMRAYEV",
+                            "publicId": "",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/58107/0d-2/{size}",
+                            "updateTime": 1739978673173,
+                            "hasPublicProfile": false,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Благодарим за ваш отзыв",
+                    "updatedTime": "2025-11-13T09:48:05.695Z"
+                },
+                "reviewId": "nSu7pFeZUfqA5f3rthunG7rMZa2Uhfl4Z",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Баха ю.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/47747/0h-2/{size}",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "mfu3bhkku2408052xgpcw1g4rm",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень хороший мастер ,уютное место всем рекомендуем💈👍🏼",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Very good craftsman, we recommend a cozy place to everyone",
+                    "tr": "Çok iyi bir usta, herkese rahat bir yer öneriyoruz"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-04T05:46:35.508Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [
+                    {
+                        "type": "photo",
+                        "id": "15452616_2a0000019a4d672829c5794a9430e262b34f",
+                        "businessId": "145864642218",
+                        "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15452616/2a0000019a4d672829c5794a9430e262b34f/{size}",
+                        "createdTime": 1762235199424,
+                        "moderation": {
+                            "status": "ACCEPTED"
+                        },
+                        "showReactions": true,
+                        "reactions": {
+                            "likes": 0,
+                            "dislikes": 0,
+                            "userReaction": "NONE"
+                        },
+                        "copyright": {
+                            "name": "Баха ю.",
+                            "publicId": "mfu3bhkku2408052xgpcw1g4rm",
+                            "imageUrlTemplate": "https://avatars.mds.yandex.net/get-yapic/47747/0h-2/{size}",
+                            "updateTime": 1762235199424,
+                            "hasPublicProfile": true,
+                            "isSubscribed": false
+                        }
+                    }
+                ],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв! 🌟 \n\nМы рады слышать, что вы оценили наш сервис и работу мастера Бахрома — настоящий профессионал своего дела! 💈 В нашем барбершопе мы стремимся создать атмосферу, где каждый клиент чувствует себя комфортно и уверенно. Если вам понравился наш подход, обязательно приходите снова — мы всегда готовы предложить вам качественные услуги и стильные решения! ✂️ Рекомендуйте нас своим друзьям, ведь хорошим сервисом стоит делиться! 💖",
+                    "updatedTime": "2025-01-29T14:40:14.928Z"
+                },
+                "reviewId": "mQv5jVCDSq97SkrhmmY_VFo2esX1VzQW",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Новфаль Усмонов",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 3 уровня",
+                    "publicId": "ydtt2fbdnmyuba7zw0mp3zeh68",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень хороший сервис. Мастер Бахром профессионал своего дела.",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Very good service. Master Fringe is a professional in his field.",
+                    "tr": "Çok iyi hizmet. Usta saçak işinde profesyoneldir."
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-26T15:03:15.346Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо большое за ваш отзыв! Нам очень приятно, что вы остались довольны визитом в наш барбершоп Cult. Мы стараемся создавать уютную атмосферу и обеспечивать высокий уровень сервиса, и ваши слова — лучшая награда для нас!\n\nБудем рады видеть вас снова! ",
+                    "updatedTime": "2025-02-24T14:03:14.506Z"
+                },
+                "reviewId": "9Y_QAp1YZ8UbnWysM1Vc194iFRnFvo",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "126615 Фазылов",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 7 уровня",
+                    "publicId": "uduxmwqgytj78xdeec572h91zg",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Все супер! Работают профессионалы, и уютно все, спасибо",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Everything is great! Professionals work, and everything is cozy, thank you",
+                    "tr": "Her şey süper! Profesyoneller çalışıyor ve her şey rahat, teşekkürler"
+                },
+                "rating": 5,
+                "updatedTime": "2025-02-23T15:30:37.602Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Большое спасибо за вашу рекомендацию! Мы гордимся тем, что наши мастера являются настоящими профессионалами своего дела и создают уютную атмосферу для каждого клиента. Будем рады видеть вас снова в нашем барбершопе!",
+                    "updatedTime": "2025-01-13T10:46:22.821Z"
+                },
+                "reviewId": "RSqDrcpi9ip5aZLrW05gacC74NjJ-6",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Davronbek Ubaydullaev",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/61207/0s-7/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "7c3q77r48xjcha1y4pg4ry8nnm",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Всем советую. Профессионалы своего дела. Уютная атмосфера. ",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I advise everyone. Professionals in their field. A cozy atmosphere. ",
+                    "tr": "Herkese tavsiye ederim. Kendi işlerinin profesyonelleri. Rahat atmosfer. "
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-11T14:16:12.246Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за вашу оценку",
+                    "updatedTime": "2025-10-07T11:43:57.724Z"
+                },
+                "reviewId": "XEePQ-404wN5cC1KDlQNjd-uADQULE",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Джавохир Н.",
+                    "avatarUrl": "",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "xjubpzru0j0uz63utf6vg7r7f4",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный сервис, самые креативные барберы в Ташкенте!",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Excellent service, the most creative barbers in Tashkent!",
+                    "tr": "Mükemmel hizmet, Taşkent'teki en yaratıcı berberler!"
+                },
+                "rating": 5,
+                "updatedTime": "2025-05-10T17:17:49.684Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш отзыв! Мы рады, что вы нашли наш барбершоп шикарным местом для приведения волос в порядок. Приходите к нам за стильной стрижкой и качественным уходом — мы гарантируем, что вы получите отличный результат и останетесь довольны!",
+                    "updatedTime": "2024-12-29T12:14:05.369Z"
+                },
+                "reviewId": "JLHdFMUD_O9MG8rel6ru-fBXLkcZrGf",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Nursultan Umurgazin",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/48449/0c-1/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "b4kue7x0n1wzhxxertc2kdj62r",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Все сюда! Шикарное место чтобы привести волосы в порядок! 💯",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Everyone over here! A great place to put your hair in order! 💯",
+                    "tr": "Herkes buraya! Saçınızı düzene sokmak için muhteşem bir yer! 💯"
+                },
+                "rating": 5,
+                "updatedTime": "2024-12-08T11:31:48.204Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за ваш замечательный отзыв, Олег! 🌟 \n\nМы очень рады, что вы оценили высокое качество и комфорт в нашем барбершопе. Ваши добрые пожелания о большой клиентской базе и благодарных посетителях вдохновляют нас продолжать делать свою работу наилучшим образом! 💈 Если вы хотите снова насладиться профессиональными услугами и атмосферой нашего заведения, обязательно приходите — мы всегда рады видеть вас! Рекомендуйте нас своим друзьям, ведь качественный уход за собой — это то, чем стоит делиться! ✂️💖",
+                    "updatedTime": "2025-01-28T14:46:17.806Z"
+                },
+                "reviewId": "zaFnOEs4Fyn2gfzmwHH2Q3c1NivqcvI",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Олег Андреевич",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/27503/0u-9/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "rq03nf596kpzjpb2nrd1pkunrc",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Хочу выразить благодарность за высокое качество и комфорт!!! Желаю большой клиентской базы и благодарных посетителей!!! Рекомендую",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "I would like to express my gratitude for the high quality and comfort!!! I wish you a large customer base and grateful visitors!!! I recommend",
+                    "tr": "Yüksek kalite ve konfor için minnettarlığımı ifade etmek istiyorum!!! Geniş bir müşteri tabanı ve minnettar ziyaretçiler diliyorum!!! Öneriyorum"
+                },
+                "rating": 5,
+                "updatedTime": "2025-01-25T14:19:56.076Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "reviewId": "xlOYwx97oE1HoqfDeTm4CpDVdwll9PSi",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Бахром Юлдашев",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/27503/0r-4/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "rubwhj19wqjucjfa17ufc08bp4",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Очень хорошее уютное место, всем рекомендую\nМастер просто молодец 💪🏽\nЯ теперь только туда приду 👍🏼🔥",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "It's a very nice cozy place, I recommend\nit to everyone. The master is just great.\nI'm just going there now. 👍🏼🔥",
+                    "tr": "Çok güzel ve rahat bir yer, herkese tavsiye ederim\nUsta sadece aferin\nŞimdi oraya sadece geleceğim"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-17T16:43:04.481Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            },
+            {
+                "businessComment": {
+                    "text": "Спасибо за приятный отзыв",
+                    "updatedTime": "2025-11-13T09:43:49.580Z"
+                },
+                "reviewId": "sIOZnTOMxUG6sQhegeYTLKMPU7L_M4k6",
+                "businessId": "145864642218",
+                "author": {
+                    "name": "Sayshox X.",
+                    "avatarUrl": "https://avatars.mds.yandex.net/get-yapic/50595/eDNmy4IwXEKtjBzpsNq2HSXAGqU-1570377351/{size}",
+                    "professionLevel": "Знаток города 2 уровня",
+                    "publicId": "8n8cx9ww2z12hv0jd48ytz6w9g",
+                    "achievements": [],
+                    "professions": [],
+                    "isSubscribed": false
+                },
+                "text": "Отличный коллектив и креативные сотрудники. Всем советую 👍",
+                "textLanguage": "ru",
+                "textTranslations": {
+                    "en": "Excellent team and creative staff. I recommend it to everyone",
+                    "tr": "Mükemmel ekip ve yaratıcı çalışanlar. Herkese tavsiye ederim"
+                },
+                "rating": 5,
+                "updatedTime": "2025-11-08T12:26:37.432Z",
+                "reactions": {
+                    "likes": 1,
+                    "dislikes": 0,
+                    "userReaction": "NONE"
+                },
+                "photos": [],
+                "videos": []
+            }
+        ],
+        "params": {
+            "offset": 0,
+            "limit": 50,
+            "count": 121,
+            "loadedReviewsCount": 50,
+            "page": 1,
+            "totalPages": 3,
+            "reviewsRemained": 71
+        },
+        "tags": [],
+        "aspects": []
+    }
+}
